@@ -1,1 +1,11 @@
 Welcome to the Overbook wiki!
+
+## Resources
+
+- https://blog.idrsolutions.com/2014/08/create-rss-feed
+- https://codehosting.net/blog/BlogEngine/post/Simple-C-Web-Server
+- https://gist.github.com/aksakalli/9191056
+- http://podba.se/validate
+- http://xmltocsharp.azurewebsites.net
+- http://www.giantbomb.com/feeds/podcast
+- https://validator.w3.org/feed
