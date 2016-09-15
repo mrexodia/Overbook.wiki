@@ -11,3 +11,4 @@ Welcome to the Overbook wiki!
 - https://validator.w3.org/feed
 - https://en.wikipedia.org/wiki/RSS_enclosure
 - http://nullprogram.com/blog/2013/09/23
+- http://www.giantbomb.com/forums/bombcast-32/adding-premium-podcast-feed-onto-overcast-podcast--1493652
